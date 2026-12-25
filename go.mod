@@ -6,7 +6,7 @@ toolchain go1.27.3
 
 require (
 	github.com/itchyny/gojq v0.12.21
-	github.com/mattn/go-runewidth v0.0.33
+	github.com/mattn/go-runewidth v0.0.34
 	github.com/spf13/cobra v1.10.2
 	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/term v0.49.0
